@@ -15,3 +15,5 @@ metadata:
 data:
   1883: "default/emqx-listeners:1883"
 ```
+
+edit svc to `LoabBalancer` type
