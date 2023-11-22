@@ -59,3 +59,17 @@ Keep Alive 是 0~65535 的整數值，代表客户端發送兩次 MQTT 協定封
 *遺囑訊息是服務端會話狀態的一部分，當會話結束遺囑訊息也無法繼續單獨存在*。
 
 服務端最終何時發布遺囑訊息，取決於 *Will Delay Interval* 到期和會話結束這兩種情況誰先發生。
+
+## 訪問控制
+
+### [Authentication](https://www.emqx.io/docs/en/latest/access-control/authn/authn.html)
+
+身分認證，用於阻止非法使用著存取。有密碼認證、JWT 任整等方式
+
+### [Authorization](https://www.emqx.io/docs/en/latest/access-control/authz/authz.html)
+
+是指對 MQTT 用戶端的發布和訂閱操作進行權限控制。可藉由內建資料庫、檔案、或透過整合 MySQL、PostgreSQL、MongoDB 和 Redis 進行授權相關操作。
+
+### [Banned Client](https://www.emqx.io/docs/en/latest/access-control/blacklist.html)
+
+黑名單功能，使用者可以透過 Dashboard 和 HTTP API 將指定客戶端加入黑名單以拒絕該客戶端訪問，除了 Client Id 外，還支援 username 甚至是 IP。
